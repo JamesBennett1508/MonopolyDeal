@@ -1,0 +1,42 @@
+{
+  "brown": {
+    "rent": [1, 2],
+    "full_set": 2
+  },
+  "light_blue": {
+    "rent": [1, 2, 3],
+    "full_set": 3
+  },
+  "pink": {
+    "rent": [1, 2, 4],
+    "full_set": 3
+  },
+  "orange": {
+    "rent": [1, 3, 5],
+    "full_set": 3
+  },
+  "red": {
+    "rent": [2, 3, 6],
+    "full_set": 3
+  },
+  "yellow": {
+    "rent": [2, 4, 6],
+    "full_set": 3
+  },
+  "green": {
+    "rent": [2, 4, 7],
+    "full_set": 3
+  },
+  "dark_blue": {
+    "rent": [3, 8],
+    "full_set": 2
+  },
+  "railroad": {
+    "rent": [1, 2, 3, 4],
+    "full_set": 4
+  },
+  "utility": {
+    "rent": [1, 2],
+    "full_set": 2
+  }
+}

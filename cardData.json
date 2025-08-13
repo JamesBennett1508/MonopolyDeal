@@ -1,0 +1,496 @@
+{
+  "DealBreaker": {
+    "type": "action",
+    "function": "DealBreaker",
+    "value": 5,
+    "count": 2,
+    "name": "Deal Breaker"
+  },
+  "SlyDeal": {
+    "type": "action",
+    "function": "SlyDeal",
+    "value": 3,
+    "count": 3,
+    "name": "Sly Deal"
+  },
+  "ForcedDeal": {
+    "type": "action",
+    "function": "ForcedDeal",
+    "value": 3,
+    "count": 3,
+    "name": "Forced Deal"
+  },
+  "DebtCollector": {
+    "type": "action",
+    "function": "DebtCollector",
+    "value": 3,
+    "count": 3,
+    "name": "Debt Collector"
+  },
+  "ItsMyBirthday": {
+    "type": "action",
+    "function": "ItsMyBirthday",
+    "value": 2,
+    "count": 3,
+    "name": "Its My Birthday"
+  },
+  "JustSayNo": {
+    "type": "action",
+    "function": "JustSayNo",
+    "value": 4,
+    "count": 3,
+    "name": "Just Say No"
+  },
+  "PassGo": {
+    "type": "action",
+    "function": "PassGo",
+    "value": 1,
+    "count": 10,
+    "name": "Pass Go"
+  },
+  "DoubleTheRent": {
+    "type": "action",
+    "function": "double_rent",
+    "value": 1,
+    "count": 2,
+    "name": "Double The Rent"
+  },
+  "RentBlueGreen": {
+    "type": "rent",
+    "colors": [
+      "dark_blue",
+      "green"
+    ],
+    "value": 1,
+    "count": 2,
+    "name": "Rent Blue Green"
+  },
+  "RentRedYellow": {
+    "type": "rent",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "value": 1,
+    "count": 2,
+    "name": "Rent Red Yellow"
+  },
+  "RentOrangePink": {
+    "type": "rent",
+    "colors": [
+      "orange",
+      "pink"
+    ],
+    "value": 1,
+    "count": 2,
+    "name": "Rent Orange Pink"
+  },
+  "RentRailUtility": {
+    "type": "rent",
+    "colors": [
+      "railroad",
+      "utility"
+    ],
+    "value": 1,
+    "count": 2,
+    "name": "Rent Rail Utility"
+  },
+  "RentBrownLightBlue": {
+    "type": "rent",
+    "colors": [
+      "brown",
+      "light_blue"
+    ],
+    "value": 1,
+    "count": 2,
+    "name": "Rent Brown Light Blue"
+  },
+  "RentWildcard": {
+    "type": "rent",
+    "colors": [
+      "dark_blue",
+      "brown",
+      "light_blue",
+      "pink",
+      "orange",
+      "red",
+      "yellow",
+      "green",
+      "railroad",
+      "utility"
+    ],
+    "value": 3,
+    "count": 3,
+    "name": "Rent Wildcard"
+  },
+  "Boardwalk": {
+    "type": "property",
+    "value": 4,
+    "count": 1,
+    "name": "Boardwalk",
+    "colors": [
+      "dark_blue"
+    ]
+  },
+  "ParkPlace": {
+    "type": "property",
+    "value": 4,
+    "count": 1,
+    "name": "Park Place",
+    "colors": [
+      "dark_blue"
+    ]
+  },
+  "BalticAvenue": {
+    "type": "property",
+    "value": 1,
+    "count": 1,
+    "name": "Baltic Avenue",
+    "colors": [
+      "brown"
+    ]
+  },
+  "MediterraneanAvenue": {
+    "type": "property",
+    "value": 1,
+    "count": 1,
+    "name": "Mediterranean Avenue",
+    "colors": [
+      "brown"
+    ]
+  },
+  "OrientalAvenue": {
+    "type": "property",
+    "value": 1,
+    "count": 1,
+    "name": "Oriental Avenue",
+    "colors": [
+      "light_blue"
+    ]
+  },
+  "VermontAvenue": {
+    "type": "property",
+    "value": 1,
+    "count": 1,
+    "name": "Vermont Avenue",
+    "colors": [
+      "light_blue"
+    ]
+  },
+  "ConnecticutAvenue": {
+    "type": "property",
+    "value": 1,
+    "count": 1,
+    "name": "Connecticut Avenue",
+    "colors": [
+      "light_blue"
+    ]
+  },
+  "StCharlesPlace": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "St. Charles Place",
+    "colors": [
+      "pink"
+    ]
+  },
+  "StatesAvenue": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "States Avenue",
+    "colors": [
+      "pink"
+    ]
+  },
+  "VirginiaAvenue": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Virginia Avenue",
+    "colors": [
+      "pink"
+    ]
+  },
+  "StJamesPlace": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "St. James Place",
+    "colors": [
+      "orange"
+    ]
+  },
+  "TennesseeAvenue": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Tennessee Avenue",
+    "colors": [
+      "orange"
+    ]
+  },
+  "NewYorkAvenue": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "New York Avenue",
+    "colors": [
+      "orange"
+    ]
+  },
+  "KentuckyAvenue": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Kentucky Avenue",
+    "colors": [
+      "red"
+    ]
+  },
+  "IndianaAvenue": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Indiana Avenue",
+    "colors": [
+      "red"
+    ]
+  },
+  "IllinoisAvenue": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Illinois Avenue",
+    "colors": [
+      "red"
+    ]
+  },
+  "AtlanticAvenue": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Atlantic Avenue",
+    "colors": [
+      "yellow"
+    ]
+  },
+  "VentnorAvenue": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Ventnor Avenue",
+    "colors": [
+      "yellow"
+    ]
+  },
+  "MarvinGardens": {
+    "type": "property",
+    "value": 3,
+    "count": 1,
+    "name": "Marvin Gardens",
+    "colors": [
+      "yellow"
+    ]
+  },
+  "PacificAvenue": {
+    "type": "property",
+    "value": 4,
+    "count": 1,
+    "name": "Pacific Avenue",
+    "colors": [
+      "green"
+    ]
+  },
+  "NorthCarolinaAvenue": {
+    "type": "property",
+    "value": 4,
+    "count": 1,
+    "name": "North Carolina Avenue",
+    "colors": [
+      "green"
+    ]
+  },
+  "PennsylvaniaAvenue": {
+    "type": "property",
+    "value": 4,
+    "count": 1,
+    "name": "Pennsylvania Avenue",
+    "colors": [
+      "green"
+    ]
+  },
+  "ShortLine": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Short Line",
+    "colors": [
+      "railroad"
+    ]
+  },
+  "ReadingRailroad": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Reading Railroad",
+    "colors": [
+      "railroad"
+    ]
+  },
+  "PennsylvaniaRailroad": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Pennsylvania Railroad",
+    "colors": [
+      "railroad"
+    ]
+  },
+  "B&O Railroad": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "B&O Railroad",
+    "colors": [
+      "railroad"
+    ]
+  },
+  "ElectricCompany": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Electric Company",
+    "colors": [
+      "utility"
+    ]
+  },
+  "WaterWorks": {
+    "type": "property",
+    "value": 2,
+    "count": 1,
+    "name": "Water Works",
+    "colors": [
+      "utility"
+    ]
+  },
+  "WildcardBlueGreen": {
+    "type": "property",
+    "colors": [
+      "dark_blue",
+      "green"
+    ],
+    "value": 4,
+    "count": 1,
+    "name": "Wildcard Property"
+  },
+  "WildcardRedYellow": {
+    "type": "property",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "value": 3,
+    "count": 2,
+    "name": "Wildcard Property"
+  },
+  "WildcardOrangePink": {
+    "type": "property",
+    "colors": [
+      "orange",
+      "pink"
+    ],
+    "value": 2,
+    "count": 2,
+    "name": "Wildcard Property"
+  },
+  "WildcardBrownLightBlue": {
+    "type": "property",
+    "colors": [
+      "brown",
+      "light_blue"
+    ],
+    "value": 1,
+    "count": 1,
+    "name": "Wildcard Property"
+  },
+  "WildcardRailUtility": {
+    "type": "property",
+    "colors": [
+      "railroad",
+      "utility"
+    ],
+    "value": 2,
+    "count": 2,
+    "name": "Wildcard Property"
+  },
+  "WildcardAny": {
+    "type": "property",
+    "colors": [
+      "dark_blue",
+      "brown",
+      "light_blue",
+      "pink",
+      "orange",
+      "red",
+      "yellow",
+      "green",
+      "railroad",
+      "utility"
+    ],
+    "value": 0,
+    "count": 2,
+    "name": "Wildcard Any"
+  },
+  "House": {
+    "type": "structure",
+    "structure": "house",
+    "value": 3,
+    "count": 30,
+    "name": "House"
+  },
+  "Hotel": {
+    "type": "structure",
+    "structure": "hotel",
+    "value": 4,
+    "count": 2,
+    "name": "Hotel"
+  },
+  "$1M": {
+    "type": "money",
+    "value": 1,
+    "count": 6,
+    "name": "$1M"
+  },
+  "$2M": {
+    "type": "money",
+    "value": 2,
+    "count": 5,
+    "name": "$2M"
+  },
+  "$3M": {
+    "type": "money",
+    "value": 3,
+    "count": 3,
+    "name": "$3M"
+  },
+  "$4M": {
+    "type": "money",
+    "value": 4,
+    "count": 3,
+    "name": "$4M"
+  },
+  "$5M": {
+    "type": "money",
+    "value": 5,
+    "count": 2,
+    "name": "$5M"
+  },
+  "$10M": {
+    "type": "money",
+    "value": 10,
+    "count": 1,
+    "name": "$10M"
+  }
+}
